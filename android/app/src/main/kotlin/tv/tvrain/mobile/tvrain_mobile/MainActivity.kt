@@ -1,4 +1,4 @@
-package com.example.dynamic_icon_native_approach
+package com.example.dynamic_app_icon
 
 import android.content.ComponentName
 import android.content.pm.PackageManager
@@ -7,7 +7,7 @@ import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
 
 class MainActivity: FlutterActivity() {
-    private val CHANNEL = "com.example.dynamic_icon_native_approach/AppIconManager"
+    private val CHANNEL = "com.example.dynamic_app_icon/AppIconManager"
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)

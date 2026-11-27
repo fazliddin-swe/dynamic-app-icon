@@ -1,3 +1,3 @@
-# dynamic_icon_native_approach
+# dynamic_app_icon
 
 A new Flutter project.

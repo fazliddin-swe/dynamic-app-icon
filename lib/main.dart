@@ -1,8 +1,8 @@
 import 'dart:developer' show log;
 import 'dart:io';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const MainApp());
 
@@ -40,7 +40,7 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   /// Method channel for communicating with the native platform.
-  static const MethodChannel _channel = MethodChannel('com.example.dynamic_icon_native_approach/AppIconManager');
+  static const MethodChannel _channel = MethodChannel('com.example.dynamic_app_icon/AppIconManager');
 
   /// Switches the app icon based on the provided [iconType].
   Future<void> switchAppIcon(AppIconType iconType) async {

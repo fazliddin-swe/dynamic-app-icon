@@ -8,7 +8,7 @@ import Flutter
     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
   ) -> Bool {
     let controller : FlutterViewController = window?.rootViewController as! FlutterViewController
-    let iconMethodChannel = FlutterMethodChannel(name: "com.example.dynamic_icon_native_approach/AppIconManager", binaryMessenger: controller.binaryMessenger)
+    let iconMethodChannel = FlutterMethodChannel(name: "com.example.dynamic_app_icon/AppIconManager", binaryMessenger: controller.binaryMessenger)
 
     iconMethodChannel.setMethodCallHandler({
       (call: FlutterMethodCall, result: @escaping FlutterResult) -> Void in

@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.dynamic_icon_native_approach"
+    namespace = "com.example.dynamic_app_icon"
     compileSdk = flutter.compileSdkVersion
 
     compileOptions {
@@ -23,7 +23,7 @@ android {
 
     defaultConfig {
         multiDexEnabled = true
-        applicationId = "com.example.dynamic_icon_native_approach"
+        applicationId = "com.example.dynamic_app_icon"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
